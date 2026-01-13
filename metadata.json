@@ -1,0 +1,7 @@
+{
+  "name": "Tianjin EduTrack AI",
+  "description": "A comprehensive student progress analysis platform that tracks homework accuracy, exam performance, and provides personalized practice based on Tianjin local exam trends.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
